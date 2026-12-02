@@ -1,0 +1,87 @@
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets and local configuration
+.env
+**/.env
+!.env.example
+!**/.env.example
+profiles.yml
+**/profiles.yml
+**/.dbt/
+
+# dbt output and logs
+target/
+**/target/
+logs/
+**/logs/
+*.log
+dbt_packages/
+**/dbt_packages/
+
+# Local service data (never commit database/object-store volumes)
+docker/postgres/data/
+docker/minio/data/
+docker/logs/
+
+# Local editor files
+.vscode/
+.DS_Store
+# Local credentials and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+profiles.yml
+**/profiles.yml
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+.aws/
+.ssh/
+secrets/
+**/secrets/
+credentials.json
+**/credentials.json
+
+# Python virtual environments and caches
+.venv/
+venv/
+env/
+ENV/
+virtualenv/
+**/.venv/
+**/venv/
+**/env/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+site-packages/
+
+# Generated build, database and log artifacts
+target/
+**/target/
+dbt_packages/
+**/dbt_packages/
+logs/
+**/logs/
+*.log
+*.sqlite
+*.sqlite3
+*.db
+.DS_Store
+.vscode/

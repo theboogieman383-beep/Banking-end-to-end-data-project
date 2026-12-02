@@ -1,0 +1,21 @@
+# Data generator (MySQL source + synthetic records)
+mysql-connector-python
+faker
+python-dotenv
+
+# CDC connector registration and Kafka consumer
+requests
+kafka-python
+
+# Object storage and Parquet batching
+boto3
+pandas
+fastparquet
+
+# Snowflake loading and dbt transformations
+snowflake-connector-python
+dbt-snowflake
+
+# PostgreSQL adapter used by the local orchestration stack / related tooling
+psycopg2-binary
+pyyaml
